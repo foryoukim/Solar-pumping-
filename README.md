@@ -26,7 +26,7 @@ for a 225 m² garden (tomato and dry onion).
 
 ## Schematic diagram
 
-At the peak of 2,624 L/day, two days of autonomy require 5.248 m³ of usable storage. The planned 3 m³ tank covers a little more than one day if its entire volume is usable.
+At the peak of 2,624 L/day, two days of autonomy require 5.248 m³ of usable storage. The planned 3 m³ tank covers a little more than one day if its entire volume is usable.![Solar-powered pumping circuit, from the panels to the garden via the controller, the submersible pump, and the tank](
 
 ## Run the app
 
