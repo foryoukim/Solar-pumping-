@@ -11,7 +11,7 @@ for a 225 m² garden (tomato and dry onion).
 
 ## App overview
 
-![Bamako garden dashboard with a 92.7333 Wp photovoltaic minimum and NASA POWER monthly data](
+![Bamako garden dashboard with a 92.7333 Wp photovoltaic minimum and NASA POWER monthly data](docs/tableau-de-bord.png)
 
 ## Reference results
 
