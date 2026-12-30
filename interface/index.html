@@ -1,1 +1,51 @@
-
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pompage solaire · Bamako</title>
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="station.css" />
+    <script defer src="vendor/gsap.min.js"></script>
+    <script defer src="vendor/d3.min.js"></script>
+    <script defer src="vendor/topojson.min.js"></script>
+    <script defer src="layout.js"></script>
+    <script defer src="station.js"></script>
+  </head>
+  <body>
+    <main class="glass-drag-dashboard" id="station">
+      <header>
+        <div class="brand">
+          <span class="brand-icon">☀</span> Pompage solaire
+        </div>
+        <nav aria-label="Navigation principale"></nav>
+        <div class="tools">
+          <button
+            id="theme"
+            title="Changer de thème"
+            aria-label="Changer de thème"
+          >
+            ◐</button
+          ><button id="full" title="Plein écran" aria-label="Plein écran">
+            ⛶
+          </button>
+        </div>
+      </header>
+      <div class="heading">
+        <div>
+          <p id="site"></p>
+          <h1></h1>
+        </div>
+        <div class="picker">
+          <select id="month" aria-label="Mois"></select
+          ><select id="source" aria-label="Source solaire">
+            <option value="projet">Référence projet</option>
+            <option value="nasa">NASA POWER</option>
+          </select>
+        </div>
+      </div>
+      <div id="alert" role="status"></div>
+      <section id="content"></section>
+    </main>
+  </body>
+</html>
