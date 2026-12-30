@@ -1,4 +1,4 @@
-"""Tableau de bord de pompage solaire. Le moteur de dimensionnement reste calculs.py."""
+"""Solar pumping dashboard. The sizing engine remains calculs.py."""
 from dataclasses import asdict
 from http.client import HTTPException
 import json
@@ -12,7 +12,7 @@ from streamlit.components.v1 import declare_component
 
 from calculs import DonneesPompage, calculer, courant_pompe_a, tension_pompe_v
 
-st.set_page_config(page_title="Pompage solaire · Bamako", page_icon="☀️", layout="wide")
+st.set_page_config(page_title="Solar pumping · Bamako", page_icon="☀️", layout="wide")
 st.markdown("""<style>
 .stMainBlockContainer{max-width:1600px;padding:0 .65rem 1rem}
 [data-testid="stHeader"]{display:none}
@@ -33,17 +33,17 @@ def monthly(url):
     with urlopen(url, timeout=8) as response:
         data = json.load(response)
     if data["parameters"][solar_key]["units"] != "kW-hr/m^2/day":
-        raise ValueError("Unité solaire inattendue")
+        raise ValueError("Unexpected solar unit")
     return data["properties"]["parameter"][solar_key]
 
 
 def validate(raw):
     values = {k: float(raw[k]) for k in defaults if k != "source"}
     if not all(isfinite(v) for v in values.values()):
-        raise ValueError("Valeur numérique invalide.")
+        raise ValueError("Invalid numeric value.")
     for k in ("annee", "mois"):
         if not values[k].is_integer():
-            raise ValueError("Date invalide.")
+            raise ValueError("Invalid date.")
         values[k] = int(values[k])
     limits = {"latitude": (-90, 90), "longitude": (-180, 180), "annee": (1984, 2100),
               "mois": (1, 12), "rendement_systeme_solaire": (0.0001, 1)}
@@ -52,9 +52,9 @@ def validate(raw):
     for k, v in values.items():
         low, high = limits.get(k, (0 if k in zero_ok else 0.000001, float("inf")))
         if not low <= v <= high:
-            raise ValueError(f"Valeur hors plage ({k}).")
+            raise ValueError(f"Value out of range ({k}).")
     if raw["source"] not in ("projet", "nasa"):
-        raise ValueError("Source solaire inconnue.")
+        raise ValueError("Unknown solar source.")
     return {**values, "source": raw["source"]}
 
 
