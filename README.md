@@ -2,7 +2,7 @@
 
 **[Open the online app](https://solar-pumping-msjuw2jwe5l4kzodhr85rz.streamlit.app/)**
 
-[View the project sheet in English (PDF)](https://www.google.com/search?q=docs/Solar_pumping_project_sheet.pdf)
+[View the project sheet in English (PDF)](docs/Solar_pumping_project_sheet.pdf)
 
 ## Objective
 
