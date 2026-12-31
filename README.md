@@ -1,4 +1,9 @@
 # Solar pumping for a garden in Bamako
+This project designs a solar water pumping system to irrigate a
+225 m² garden (tomato and onion) from a borehole in Bamako, Mali.
+
+PV panels power a submersible pump during the day, and water is
+stored in a tank, so no battery is needed.
 
 **[Open the online app](https://solar-pumping-msjuw2jwe5l4kzodhr85rz.streamlit.app/)**
 
